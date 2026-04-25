@@ -1,1 +1,1 @@
-# PhaseGNN
+# PhaseconeGNN
