@@ -1,0 +1,7 @@
+# PyTorch is installed separately; see README for the CUDA 11.8 command.
+# These supporting-package pins are a proposed Python 3.10 environment,
+# not an export recovered from the original server.
+numpy==1.24.4
+scipy==1.10.1
+scikit-learn==1.2.2
+tqdm==4.65.0

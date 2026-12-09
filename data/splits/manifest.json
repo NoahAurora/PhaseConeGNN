@@ -1,0 +1,18 @@
+{
+  "split": "0.05-0.05-0.9__full",
+  "combined_sha256": "ceee8960bd9f26916d5355142682ec91988b62492e7c0c154249e0d4249c0c7c",
+  "files": {
+    "train.txt": {
+      "sha256": "13274483193f790868678c20ae0118172c0361387cac03172ba261578c57060b",
+      "graphs": 4157
+    },
+    "valid.txt": {
+      "sha256": "72812f4ab00468b756e949ba3d797f15455c0f0aade84c868a71763f1e534c24",
+      "graphs": 4157
+    },
+    "test.txt": {
+      "sha256": "2713584b653052f0b7b89554ab88cfd3764e81bcc483ef0a37536329cb347cbc",
+      "graphs": 74841
+    }
+  }
+}

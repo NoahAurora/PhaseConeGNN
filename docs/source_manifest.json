@@ -1,0 +1,28 @@
+{
+  "description": "Original experiment Python file SHA-256 values. Files not listed in release_modifications remain unchanged; modified-file hashes are recorded separately.",
+  "files": {
+    "feature_utils.py": "d48ac957c24e1e53312e630fa0556dc0e8ea1ee985794677b7929e044988855b",
+    "layers.py": "901ba3f64aa2cbf70d6853f5570d048d88245d4857078ae15ebf3caec57a5d4e",
+    "loaddata.py": "3fbbbeb3e37030bfcd13786b2c50d1fdc38af8cb6f706375aafb094402d12358",
+    "load_data.py": "b9de8591d76f59aff54e30747f0ae08e9c8930b5f2dc398c501a9ab4073c5b18",
+    "model.py": "9d9989d4254fc5b473d963ab81660ff56a5ade58efc23d2f57cb94a8013310f4",
+    "normalization.py": "9a3f11ec45deb9d24e3209ab776f40bcfabb97642a138392028c732f0bcb4820",
+    "support_utils.py": "b6c22de111423f8318f314f14fc38e80cfbb941f5c570ada9febdef551d5f19a",
+    "train.py": "abebfc197e67836af74f818105ae14a66e4afa69b437684706e9358691c8387b",
+    "utils.py": "21132c6d2615567f1c85126eee245e1da77ccfa8aef090670f1404116b665b0c",
+    "__init__.py": "20a9fd28e015f9fc4f6c96690c4e2802bc840c5a391417fba2337a2a718f5ffb",
+    "tests/test_ablation_protocol.py": "869e4185c23b2f1499800fbf793d003681dd8c360929221137fc364f9c9e601b",
+    "experiments/ablation/run_ablation.py": "084cec9d9f5d5fd60eb064b5659b69b39d810b1bcdc29e97c1188610961eb421",
+    "experiments/ablation/ablation_models.py": "9b204c3f70c7fe9fb6f9c6562e72b769196d7b1dcd39d8771d376b2da828f07b"
+  },
+  "release_modifications": {
+    "train.py": {
+      "sha256": "bc9331237b9f13c27fda5b33d876678189aa6522d021da0c9adc4b223731bbb7",
+      "changes": [
+        "Restrict task choices to eq (EGI) and prob (SPP).",
+        "Reject unsupported legacy task branches.",
+        "Display only EGI/SPP in epoch logs; retain pair-distance labels required by EGI."
+      ]
+    }
+  }
+}

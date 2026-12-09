@@ -1,0 +1,29 @@
+{
+  "split_file": "0.05-0.05-0.9__full",
+  "main_seeds": "0,1,2,3,4,5,6,7,8,9",
+  "ablation_seeds": "0",
+  "arguments": {
+    "layer_num": 5,
+    "out_dim": 128,
+    "feature_type": "one-hot",
+    "in_dim": 3,
+    "use_eda_feat": 0,
+    "cache_graph_side_info": 1,
+    "support_dim": 64,
+    "support_seed": 2024,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.05,
+    "batch_size": 128,
+    "epochs": 500,
+    "patience": 40,
+    "eval_step": 1,
+    "loss_type": "mae",
+    "use_backward": -1,
+    "use_layer_moe": 1,
+    "lambda_not": 0.05,
+    "lambda_and": 0.02,
+    "metric_threshold": 0.5,
+    "num_workers": 1
+  }
+}

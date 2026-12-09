@@ -1,0 +1,7 @@
+# Portable dependency ranges, not a lock of the original server environment.
+# For the manuscript environment, use requirements-paper.txt instead.
+numpy>=1.24,<3
+scipy>=1.10
+scikit-learn>=1.2
+tqdm>=4.65
+torch>=2.0
