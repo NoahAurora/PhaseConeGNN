@@ -2,7 +2,7 @@
 
 Anonymous release of the PhaseConeGNN training and evaluation code for signed AIG graphs, including the main model and five ablation variants. The two tasks are equivalent-gate identification (EGI) and signal probability prediction (SPP). Direct training accepts only `--task_type eq` (EGI) or `--task_type prob` (SPP). [中文说明](README.zh-CN.md).
 
-**Release status:** the source and fixed splits are included. The processed dataset download URL, original server environment export, trained paper checkpoints, and full paper result logs are not included yet. The dataset must be obtained separately. The synthetic check below runs without that dataset and checks the software pipeline; it does not reproduce paper accuracy. See [validation status](docs/VALIDATION.md).
+**Release status:** the source and fixed splits are included. The processed dataset is publicly available on [Hugging Face](https://huggingface.co/datasets/Noah0519/AIGdataset). The original server environment export, trained paper checkpoints, and full paper result logs are not included yet. Download the dataset separately using the instructions below. The synthetic check below runs without that dataset and checks the software pipeline; it does not reproduce paper accuracy. See [validation status](docs/VALIDATION.md).
 
 ## 1. Environment
 
@@ -38,7 +38,9 @@ python scripts/self_check.py --work-dir runs/synthetic_check
 
 ## 3. Obtain and check the processed data
 
-**Dataset download: pending author-supplied URL.** This repository does not contain the processed graph CSVs or the large label archive. Do not substitute arbitrary graphs or regenerate a split when comparing reported results. [Data format and preparation](docs/DATA.md).
+**Dataset download:** [AIGdataset on Hugging Face](https://huggingface.co/datasets/Noah0519/AIGdataset). Open the dataset's **Files and versions** tab and download `AIGDataset.zip`. Extract it, then set `--data-root` to the directory that directly contains `split/`, `npz/`, and the graph folders, as illustrated below. If extraction produces additional enclosing folders, navigate inside them to locate that directory.
+
+The processed graph CSVs and large label archive are distributed through the dataset link rather than this source repository. Use the fixed split shipped with this repository; do not substitute arbitrary graphs or regenerate a split when comparing reported results. [Data format and preparation](docs/DATA.md).
 
 ```text
 DATA_ROOT/

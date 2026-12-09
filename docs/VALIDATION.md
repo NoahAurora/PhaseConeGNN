@@ -28,7 +28,7 @@ For the real SPP smoke only, the test graph contained 756 target nodes and yield
 - Dataset validation checks the fixed split and local graph file presence; it does not verify every label or reproduce dataset construction.
 - A real-data SPP smoke run checks the supplied dataset with the paper model size on one graph per partition.
 
-No full 500-epoch / ten-seed A800 experiment or reproduction of reported paper accuracy is claimed. Original server dependency versions beyond the manuscript record, original trained paper checkpoints, full paper logs, dataset download URL and license/citation metadata remain pending.
+No full 500-epoch / ten-seed A800 experiment or reproduction of reported paper accuracy is claimed. Original server dependency versions beyond the manuscript record, original trained paper checkpoints, full paper logs and license/citation metadata remain pending. The dataset download URL was supplied on 2026-12-09 and added to both READMEs and the data guide; archive/layout compatibility was confirmed by the author. The hosted archive has not been downloaded and revalidated during this documentation update.
 
 ## Two-task interface recheck
 

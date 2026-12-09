@@ -2,7 +2,7 @@
 
 本仓库包含 PhaseConeGNN 主模型、等效门识别（EGI）/SPP 两项任务及五项消融实验。直接训练仅提供 `--task_type eq`（等效门识别）和 `--task_type prob`（SPP）两个选项。模型与两项任务的训练逻辑保留，训练入口及日志已统一为这两个任务；新增统一配置、启动脚本、数据检查和验证说明。完整说明见 [English README](README.md)。
 
-**当前状态：**已包含代码及固定数据划分；数据下载链接、服务器原始环境导出、论文预训练权重和完整结果日志仍待作者补充。合成数据自检可以独立运行，但不能作为论文指标已复现的证据。
+**当前状态：**已包含代码及固定数据划分，处理后数据可从 [Hugging Face](https://huggingface.co/datasets/Noah0519/AIGdataset) 公开下载；服务器原始环境导出、论文预训练权重和完整结果日志仍待作者补充。合成数据自检可以独立运行，但不能作为论文指标已复现的证据。
 
 ## 环境
 
@@ -30,7 +30,7 @@ python scripts/self_check.py
 
 ## 准备真实数据
 
-数据集下载链接：**待作者提供**。数据根目录应直接包含 `split/`、`npz/` 和各图目录。细节见 [数据格式](docs/DATA.md)。
+数据集下载地址：[Hugging Face / AIGdataset](https://huggingface.co/datasets/Noah0519/AIGdataset)。进入 **Files and versions**，下载 `AIGDataset.zip` 并解压。将 `--data-root` 指向直接包含 `split/`、`npz/` 和各图目录的那一层；如果解压后还有外层文件夹，请继续进入，直到找到这三个部分。使用本仓库提供的固定划分，具体格式见 [数据说明](docs/DATA.md)。
 
 ```bash
 python scripts/check_data.py --data-root "/path/to/ForgeEDA_proxy_processed" --install-splits
@@ -60,4 +60,4 @@ python scripts/run.py --mode ablation --task spp --backend cuda --device 0 --dat
 
 最低验证 MAE 的 checkpoint 用于最终测试，测试集不参与模型选择。主实验汇总为均值和样本标准差。更多指标、计时和缓存行为见 [实验协议](docs/PROTOCOL.md)。
 
-验证状态见 [docs/VALIDATION.md](docs/VALIDATION.md)。当前未重新执行 A800 上的完整 500 epochs、十 seed 训练；不能据本次代码整理宣称已复现论文精度。数据授权、代码许可证、引用信息、数据下载地址和最终论文结果仍需作者核对补齐。
+验证状态见 [docs/VALIDATION.md](docs/VALIDATION.md)。当前未重新执行 A800 上的完整 500 epochs、十 seed 训练；不能据本次代码整理宣称已复现论文精度。数据授权、代码许可证、引用信息和最终论文结果仍需作者核对补齐。

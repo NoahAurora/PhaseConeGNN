@@ -1,6 +1,19 @@
 # Processed data contract
 
-The loader consumes the processed ForgeEDA proxy dataset already used by the experiment. This release does not supply or claim an end-to-end raw RTL-to-dataset pipeline. The download URL and preprocessing provenance must accompany the processed data release.
+The loader consumes the processed ForgeEDA proxy dataset already used by the experiment. This release does not supply or claim an end-to-end raw RTL-to-dataset pipeline. The processed data archive is available at [Hugging Face / AIGdataset](https://huggingface.co/datasets/Noah0519/AIGdataset). Preprocessing provenance and dataset redistribution terms should accompany the dataset release.
+
+## Download and extraction
+
+1. Open [the dataset file list](https://huggingface.co/datasets/Noah0519/AIGdataset/tree/main) and download `AIGDataset.zip`.
+2. Extract the archive to a writable location.
+3. Locate the directory directly containing `split/`, `npz/`, and the individual graph folders. Use that directory as `--data-root`, rather than the archive path or an enclosing extraction directory.
+4. From the source repository root, run the command below to validate the layout and install the repository's fixed split files if missing. Existing different split files are not overwritten.
+
+```bash
+python scripts/check_data.py --data-root "/path/to/ForgeEDA_proxy_processed" --install-splits
+```
+
+For SPP-only checks, append `--task spp`. EGI requires the matching `npz/labels.npz` archive. The public hosting URL exposes the dataset account name; it is not an anonymized access endpoint.
 
 ## Files
 
@@ -27,4 +40,4 @@ EGI reads the complete approximately 1.4 GB `labels.npz` dictionary and caches i
 
 ## Publishing the data
 
-Host graph files and pair labels separately from GitHub source. Publish their version, archive checksum, download instructions, license/redistribution terms, preprocessing description, and the supplied split files. Until that URL is supplied, the real-data reproduction procedure requires a separately obtained local dataset.
+Graph files and pair labels are hosted separately from GitHub source in the [public Hugging Face dataset](https://huggingface.co/datasets/Noah0519/AIGdataset). Keep the downloaded archive and its version/checksum with the experiment records. Dataset license/redistribution terms, preprocessing provenance and citation metadata still require author confirmation. The fixed split files are supplied in this source repository.
